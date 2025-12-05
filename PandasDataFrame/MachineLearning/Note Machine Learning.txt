@@ -1,0 +1,13 @@
+Cara-Cara Menormalisasikan data :
+1. Simple Feature Scaling
+   teknink ini menghasilkan nilai dari rentang 0-1
+   Formula : Xnew = Xold/Xmax
+2. Min Max Normalization
+   setiap atribut akan dikurangi nilai min, hasil yang didapat rentang 0-1
+   Formula : Xnew = (Xold-Xmin)/(Xmax-Xmin)
+3. Mean Normalization
+   Teknik ini menggunakan nilai rata-rata
+   Formula : Xnew = (Xold-Xavg)/(Xmax-Xmin)
+4. Standarization (Z-Score)
+   menentukan seberapa besar jaraksuatu nilai terhadap rata-ratanya dalam satuan standar deviasinya
+   Formula : Xnew = (Xold-Xmin)/(Xmax-Xmin)
